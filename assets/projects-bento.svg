@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="356" viewBox="0 0 1200 356" role="img" aria-label="Selected Open-Source Projects">
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Mono', 'DejaVu Sans Mono', 'Consolas', monospace; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1200" height="356" rx="14" fill="#181825" stroke="#313244" stroke-width="1.2"/>
+  <text x="32" y="34" class="mono" font-size="11" letter-spacing="1.0" fill="#6c7086">SELECTED WORK  &#183;  FLAGSHIP REPOSITORIES</text>
+  <line x1="356" y1="30" x2="1168" y2="30" stroke="#313244" stroke-width="1"/>
+
+  
+    <g transform="translate(32, 52)">
+      <rect x="0" y="0" width="556" height="136" rx="12" fill="#1e1e2e" stroke="#313244" stroke-width="1.2"/>
+      <rect x="0" y="18" width="3.5" height="100" rx="1.75" fill="#fab387"/>
+      <circle cx="24" cy="28" r="3.5" fill="#fab387">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="36" y="32" class="mono" font-size="10.5" letter-spacing="0.8" fill="#fab387">AGENTIC CAD-BIM</text>
+      <text x="24" y="60" class="sans" font-size="19" font-weight="600" fill="#cdd6f4">OpenConstructionDesign</text>
+      <text x="24" y="84" class="sans" font-size="13.5" fill="#a6adc8">Open-source CAD-BIM editor where engineers and AI agents share the</text>
+      <text x="24" y="102" class="sans" font-size="13.5" fill="#a6adc8">same live model across desktop, browser, CLI, MCP and IFC workflows.</text>
+      <line x1="24" y1="112" x2="532" y2="112" stroke="#313244" stroke-width="1"/>
+      <text x="24" y="128" class="mono" font-size="10.5" fill="#6c7086">TypeScript &#183; MCP &#183; IFC / ERP</text>
+      <text x="532" y="128" text-anchor="end" class="mono" font-size="10.5" fill="#cdd6f4">144 Shared Tools</text>
+    </g>
+
+  
+    <g transform="translate(612, 52)">
+      <rect x="0" y="0" width="556" height="136" rx="12" fill="#1e1e2e" stroke="#313244" stroke-width="1.2"/>
+      <rect x="0" y="18" width="3.5" height="100" rx="1.75" fill="#cba6f7"/>
+      <circle cx="24" cy="28" r="3.5" fill="#cba6f7">
+        <animate attributeName="opacity" values="1;0.35;1" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="36" y="32" class="mono" font-size="10.5" letter-spacing="0.8" fill="#cba6f7">LLM POST-TRAINING / RLVR</text>
+      <text x="24" y="60" class="sans" font-size="19" font-weight="600" fill="#cdd6f4">halo</text>
+      <text x="24" y="84" class="sans" font-size="13.5" fill="#a6adc8">Verifiable-reward reinforcement learning (RLVR / GRPO) workflows for</text>
+      <text x="24" y="102" class="sans" font-size="13.5" fill="#a6adc8">open-weight coding models built on White Circle Halo.</text>
+      <line x1="24" y1="112" x2="532" y2="112" stroke="#313244" stroke-width="1"/>
+      <text x="24" y="128" class="mono" font-size="10.5" fill="#6c7086">Python &#183; PyTorch &#183; vLLM</text>
+      <text x="532" y="128" text-anchor="end" class="mono" font-size="10.5" fill="#cdd6f4">Offline GRPO / RLVR</text>
+    </g>
+
+  
+    <g transform="translate(32, 204)">
+      <rect x="0" y="0" width="556" height="136" rx="12" fill="#1e1e2e" stroke="#313244" stroke-width="1.2"/>
+      <rect x="0" y="18" width="3.5" height="100" rx="1.75" fill="#94e2d5"/>
+      <circle cx="24" cy="28" r="3.5" fill="#94e2d5">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="36" y="32" class="mono" font-size="10.5" letter-spacing="0.8" fill="#94e2d5">DIGITAL CONTROL &#183; ATMEGA328P</text>
+      <text x="24" y="60" class="sans" font-size="19" font-weight="600" fill="#cdd6f4">z-domain-motor-control</text>
+      <text x="24" y="84" class="sans" font-size="13.5" fill="#a6adc8">Bare-metal ATmega328P PI controller with exact ZOH IIR filtering and</text>
+      <text x="24" y="102" class="sans" font-size="13.5" fill="#a6adc8">browser-side 1&#8211;3 pole OE-LM system identification over Web Serial.</text>
+      <line x1="24" y1="112" x2="532" y2="112" stroke="#313244" stroke-width="1"/>
+      <text x="24" y="128" class="mono" font-size="10.5" fill="#6c7086">C++11 &#183; JS float64 &#183; 50 Hz</text>
+      <text x="532" y="128" text-anchor="end" class="mono" font-size="10.5" fill="#cdd6f4">731 B RAM &#183; 0.006 RPM err</text>
+    </g>
+
+  
+    <g transform="translate(612, 204)">
+      <rect x="0" y="0" width="556" height="136" rx="12" fill="#1e1e2e" stroke="#313244" stroke-width="1.2"/>
+      <rect x="0" y="18" width="3.5" height="100" rx="1.75" fill="#89b4fa"/>
+      <circle cx="24" cy="28" r="3.5" fill="#89b4fa">
+        <animate attributeName="opacity" values="1;0.35;1" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="36" y="32" class="mono" font-size="10.5" letter-spacing="0.8" fill="#89b4fa">EMBEDDED FIRMWARE &#183; RP2040</text>
+      <text x="24" y="60" class="sans" font-size="19" font-weight="600" fill="#cdd6f4">Weather Station &amp; Telemetry</text>
+      <text x="24" y="84" class="sans" font-size="13.5" fill="#a6adc8">Bare-metal C firmware suite for RP2040 featuring a live web telemetry</text>
+      <text x="24" y="102" class="sans" font-size="13.5" fill="#a6adc8">station, LoRa wireless links and IMU sensor data logging.</text>
+      <line x1="24" y1="112" x2="532" y2="112" stroke="#313244" stroke-width="1"/>
+      <text x="24" y="128" class="mono" font-size="10.5" fill="#6c7086">C &#183; CMake &#183; RP2040 / LoRa / MQTT</text>
+      <text x="532" y="128" text-anchor="end" class="mono" font-size="10.5" fill="#cdd6f4">Edge Telemetry</text>
+    </g>
+</svg>
