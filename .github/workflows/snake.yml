@@ -16,14 +16,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      # Neutral grey cells matched to GitHub's canvas; the snake carries the profile accent.
+      # Emerald cell ramp starting from GitHub's empty-cell colour; the snake uses the profile accent.
       - name: Generate dark and light snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#f0883e&color_dots=#161b22,#2d333b,#444c56,#768390,#adbac7
-            dist/github-contribution-grid-snake-light.svg?palette=github-light&color_snake=#bc4c00&color_dots=#ebedf0,#d1d9e0,#afb8c1,#818b98,#59636e
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#10b981&color_dots=#161b22,#0b3b2c,#0f5e45,#14875f,#34d399
+            dist/github-contribution-grid-snake-light.svg?palette=github-light&color_snake=#059669&color_dots=#ebedf0,#c9f2df,#86dcb5,#2fb383,#0b7a5a
 
       - name: Push snake SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v4

@@ -1,51 +1,61 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img src="./assets/hero-light.svg" width="100%" alt="Aulo Cezar. Electrical engineering, IFBA, Vitória da Conquista, Bahia, Brazil. A stem plot of a simulated PI step response settling on its setpoint.">
+  <img src="./assets/hero-light.svg" width="100%" alt="Aulo Cezar (@Aulo007). Embedded systems and microcontrollers; systems programming in C, C++, Rust and Python; web interfaces and AI tooling. Electrical Engineering, IFBA, Vitória da Conquista, Brazil.">
 </picture>
 
-Most of what I build is a feedback loop. Some of them run at 50 Hz on an 8-bit microcontroller with no operating system. Others train open-weight models on rewards a program can check (RLVR), with the checks running in a sandbox. I also work on CAD-BIM tooling that people and AI agents edit together.
+I mostly build embedded systems: bare-metal firmware for the RP2040 and ATmega328P, sensor telemetry over LoRa and MQTT, and the browser interfaces that talk to the boards. I program in **C, C++, Rust and Python**, with TypeScript for web tools. Outside hardware I work on an open-source CAD-BIM editor and on post-training open-weight models.
 
 Hugging Face: [Eirwyn007](https://huggingface.co/Eirwyn007)
 
-<br>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/loop-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/loop-light.svg">
-  <img src="./assets/loop-light.svg" width="100%" alt="Block diagram of one negative feedback loop labelled twice. Motor controller: setpoint, PI with SIMC tuning, motor and driver, shaft speed, speed feedback at 50 Hz. Post-training: task, Offline GRPO, open-weight model, completion, sandboxed verifier.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pillars-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pillars-light.svg">
+  <img src="./assets/pillars-light.svg" width="100%" alt="Three areas. Embedded and microcontrollers (main focus): bare-metal C, C++ and Rust on RP2040 and ATmega328P, LoRa, MQTT, sensors. Web interfaces and tooling: browser UIs for hardware, CAD-BIM, TypeScript, Web Serial. AI and systems engineering: Python, PyTorch, vLLM, RLVR and GRPO post-training, sandboxes.">
 </picture>
-
-<sub>The same loop with two different plants: a motor on an ATmega328P and a language model under post-training.</sub>
 
 ## Selected work
 
-**[OpenConstructionDesign](https://github.com/Aulo007/OpenConstructionDesign)**<br>
-An open-source CAD-BIM editor where a person and an AI agent share the same 144 modeling tools, from the desktop app, the browser, a CLI or an MCP server. It reads and writes IFC and connects to ERP systems.<br>
-<sub>TypeScript · MCP · IFC</sub>
-
-**[halo](https://github.com/Aulo007/halo)**<br>
-Post-training workflows for open-weight coding and multimodal models, using verifiable rewards and Offline GRPO. Built on White Circle Halo.<br>
-<sub>Python · PyTorch · vLLM</sub>
-
-**[z-domain-motor-control](https://github.com/Aulo007/z-domain-motor-control)**<br>
-A bare-metal `50 Hz` digital PI speed controller for the ATmega328P that fits in `731 B` of SRAM, with an exact ZOH IIR filter, Skogestad SIMC tuning and a `-20 %/s` soft stop. The browser side identifies 1 to 3 pole `G(z)` models over Web Serial in `float64` (OE-LM). Steady-state error is `0.006 RPM`, and the fit holds at `R² = 0.9991` up to `243.3 RPM`.<br>
-<sub>C++11 · Web Serial · JavaScript</sub>
-
-**Embedded and telemetry**<br>
-Bare-metal C on the RP2040: a [weather station with a web interface](https://github.com/Aulo007/Estacao-Meteorologica-com-Interface-Web), a [LoRa transmitter](https://github.com/Aulo007/Transmissor_Lora) for radio telemetry, and an [IMU data logger](https://github.com/Aulo007/IMU_DataLogger).<br>
-<sub>C · RP2040 · LoRa</sub>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Embedded systems and RP2040 telemetry</b><br>
+      Bare-metal C and C++ on the RP2040 (Raspberry Pi Pico, BitDogLab): a
+      <a href="https://github.com/Aulo007/Estacao-Meteorologica-com-Interface-Web">weather station with a live web interface</a>,
+      a <a href="https://github.com/Aulo007/Transmissor_Lora">LoRa transmitter</a>,
+      an <a href="https://github.com/Aulo007/IMU_DataLogger">IMU data logger</a>,
+      a <a href="https://github.com/Aulo007/Balanca-com-celula-de-carga">load-cell scale</a>
+      and <a href="https://github.com/Aulo007/Atividade_MQTT">MQTT telemetry</a>.<br>
+      <code>C</code> <code>C++</code> <code>RP2040</code> <code>LoRa</code> <code>MQTT</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Aulo007/OpenConstructionDesign"><b>OpenConstructionDesign</b></a><br>
+      Open-source CAD-BIM editor for the browser, desktop and CLI. People and AI agents work through the same 144 modeling tools, over MCP too, with IFC import/export and ERP integration.<br>
+      <code>TypeScript</code> <code>Web</code> <code>MCP</code> <code>IFC</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Aulo007/halo"><b>halo</b></a> · <a href="https://huggingface.co/Eirwyn007">Eirwyn007 on Hugging Face</a><br>
+      Post-training for open-weight coding and multimodal LLMs with verifiable rewards (RLVR, Offline GRPO), vLLM inference and sandboxed verification of generated code.<br>
+      <code>Python</code> <code>PyTorch</code> <code>vLLM</code> <code>Sandboxes</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Aulo007/z-domain-motor-control"><b>z-domain-motor-control</b></a><br>
+      Bare-metal ATmega328P speed controller running at 50 Hz in 731 B of SRAM, with a browser UI over Web Serial that identifies <i>G(z)</i> models in <code>float64</code>.<br>
+      <code>C++11</code> <code>ATmega328P</code> <code>Web Serial</code> <code>JS</code>
+    </td>
+  </tr>
+</table>
 
 ## Stack
 
-<dl>
-  <dt>Post-training and inference</dt>
-  <dd>PyTorch, Transformers, PEFT / LoRA, Offline GRPO / RLVR, vLLM, White Circle Halo</dd>
-  <dt>Agent systems and sandboxes</dt>
-  <dd>Linux <code>bubblewrap</code>, Modal gVisor, Baseten Sandboxes, MCP, Docker, TypeScript, Python</dd>
-  <dt>Control and bare metal</dt>
-  <dd>C / C++11, ATmega328P, RP2040, PlatformIO, Web Serial, SymPy, <code>python-control</code></dd>
-</dl>
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | C, C++, Rust, Python, TypeScript |
+| **Embedded and microcontrollers** | RP2040 / Pico SDK, ATmega328P, PlatformIO, CMake, LoRa, MQTT, sensor telemetry, hardware-in-the-loop |
+| **Web interfaces and tooling** | TypeScript, JavaScript, HTML / CSS, Canvas and SVG, Web Serial, MCP, IFC |
+| **AI and systems engineering** | PyTorch, Transformers, PEFT / LoRA, Offline GRPO / RLVR, vLLM, Linux `bubblewrap`, Modal gVisor, Docker |
 
 ## Contributions
 
