@@ -1,48 +1,56 @@
-<div align="center">
-  <img src="./assets/hero-catppuccin.svg" alt="Aulo Cezar — LLM Post-Training (RLVR / GRPO), Multi-Agent Systems, Embedded C/C++ and Digital Control" width="100%" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img src="./assets/hero-light.svg" width="100%" alt="Aulo Cezar. Electrical engineering, IFBA, Vitória da Conquista, Bahia, Brazil. A stem plot of a simulated PI step response settling on its setpoint.">
+</picture>
 
-<br />
+Most of what I build is a feedback loop. Some of them run at 50 Hz on an 8-bit microcontroller with no operating system. Others train open-weight models on rewards a program can check (RLVR), with the checks running in a sandbox. I also work on CAD-BIM tooling that people and AI agents edit together.
 
-I build systems that connect **low-level deterministic control and firmware** with **verifiable LLM post-training (`RLVR` / Offline GRPO)** and **multi-agent tooling**. Based in Vitória da Conquista, Bahia (Electrical Engineering, IFBA), I spend most of my time shipping reproducible C/C++ hardware loops, isolated execution sandboxes, and GPU training harnesses where outputs can be checked mathematically or programmatically.
+Hugging Face: [Eirwyn007](https://huggingface.co/Eirwyn007)
 
-- **Hugging Face:** [Eirwyn007](https://huggingface.co/Eirwyn007)
-- **Focus:** Post-training open-weight coding models, sandboxed code verification, agentic CAD/BIM tooling, and discrete-time embedded control.
+<br>
 
-<br />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/loop-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/loop-light.svg">
+  <img src="./assets/loop-light.svg" width="100%" alt="Block diagram of one negative feedback loop labelled twice. Motor controller: setpoint, PI with SIMC tuning, motor and driver, shaft speed, speed feedback at 50 Hz. Post-training: task, Offline GRPO, open-weight model, completion, sandboxed verifier.">
+</picture>
 
-<div align="center">
-  <img src="./assets/stack-pipeline.svg" alt="Silicon-to-Frontier systems pipeline: Bare-Metal & Control, Isolated Verification, Agents & CAD Tooling, LLM Post-Training" width="100%" />
-</div>
-
-<br />
+<sub>The same loop with two different plants: a motor on an ATmega328P and a language model under post-training.</sub>
 
 ## Selected work
 
-<div align="center">
-  <img src="./assets/projects-bento.svg" alt="Flagship repositories: OpenConstructionDesign, halo, z-domain-motor-control, and RP2040 Weather Station & Telemetry" width="100%" />
-</div>
+**[OpenConstructionDesign](https://github.com/Aulo007/OpenConstructionDesign)**<br>
+An open-source CAD-BIM editor where a person and an AI agent share the same 144 modeling tools, from the desktop app, the browser, a CLI or an MCP server. It reads and writes IFC and connects to ERP systems.<br>
+<sub>TypeScript · MCP · IFC</sub>
 
-<br />
+**[halo](https://github.com/Aulo007/halo)**<br>
+Post-training workflows for open-weight coding and multimodal models, using verifiable rewards and Offline GRPO. Built on White Circle Halo.<br>
+<sub>Python · PyTorch · vLLM</sub>
 
-| Repository | What it does | Stack |
-| --- | --- | --- |
-| **[`OpenConstructionDesign`](https://github.com/Aulo007/OpenConstructionDesign)** | Open-source CAD-BIM editor where engineers and AI agents edit the same live model with 144 shared tools across desktop, browser, CLI, MCP, and IFC/ERP workflows. | TypeScript · MCP · IFC |
-| **[`halo`](https://github.com/Aulo007/halo)** | Post-training and verifiable-reward (`RLVR` / GRPO) workflows for open-weight coding models built on White Circle Halo. | Python · PyTorch · vLLM |
-| **[`z-domain-motor-control`](https://github.com/Aulo007/z-domain-motor-control)** | Bare-metal `ATmega328P` PI speed controller (`50 Hz`, `731 B` SRAM) with exact ZOH IIR filtering, Skogestad SIMC tuning, `-20 %/s` soft-stop ramping, and a `float64` Web Serial identifier for 1–3 pole `G(z)` models. | C++11 · Web Serial · JS |
-| **[`Estacao-Meteorologica-com-Interface-Web`](https://github.com/Aulo007/Estacao-Meteorologica-com-Interface-Web)** | RP2040 embedded weather station firmware in C with live web telemetry. | C · CMake · RP2040 |
-| **[`Transmissor_Lora`](https://github.com/Aulo007/Transmissor_Lora)** · **[`IMU_DataLogger`](https://github.com/Aulo007/IMU_DataLogger)** | Low-level C firmware for LoRa wireless telemetry and IMU sensor data logging. | C · LoRa · Embedded |
+**[z-domain-motor-control](https://github.com/Aulo007/z-domain-motor-control)**<br>
+A bare-metal `50 Hz` digital PI speed controller for the ATmega328P that fits in `731 B` of SRAM, with an exact ZOH IIR filter, Skogestad SIMC tuning and a `-20 %/s` soft stop. The browser side identifies 1 to 3 pole `G(z)` models over Web Serial in `float64` (OE-LM). Steady-state error is `0.006 RPM`, and the fit holds at `R² = 0.9991` up to `243.3 RPM`.<br>
+<sub>C++11 · Web Serial · JavaScript</sub>
 
-## Core stack
+**Embedded and telemetry**<br>
+Bare-metal C on the RP2040: a [weather station with a web interface](https://github.com/Aulo007/Estacao-Meteorologica-com-Interface-Web), a [LoRa transmitter](https://github.com/Aulo007/Transmissor_Lora) for radio telemetry, and an [IMU data logger](https://github.com/Aulo007/IMU_DataLogger).<br>
+<sub>C · RP2040 · LoRa</sub>
 
-| Domain | Tooling |
-| --- | --- |
-| **LLM post-training & inference** | PyTorch, Hugging Face Transformers, PEFT / LoRA, Offline GRPO / RLVR, vLLM, White Circle Halo |
-| **Verification & agentic infra** | Linux `bubblewrap` (`bwrap`), Modal gVisor, Baseten Sandboxes, Python, TypeScript, MCP, Docker |
-| **Embedded & digital control** | C, C++11, ATmega328P (`Timer1` / `INT0`), RP2040 SDK, PlatformIO, Web Serial, SymPy, `python-control`, Z-domain identification (ARX / OE-LM), LoRa, MQTT |
+## Stack
 
-## Contribution activity
+<dl>
+  <dt>Post-training and inference</dt>
+  <dd>PyTorch, Transformers, PEFT / LoRA, Offline GRPO / RLVR, vLLM, White Circle Halo</dd>
+  <dt>Agent systems and sandboxes</dt>
+  <dd>Linux <code>bubblewrap</code>, Modal gVisor, Baseten Sandboxes, MCP, Docker, TypeScript, Python</dd>
+  <dt>Control and bare metal</dt>
+  <dd>C / C++11, ATmega328P, RP2040, PlatformIO, Web Serial, SymPy, <code>python-control</code></dd>
+</dl>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Aulo007/Aulo007/output/github-contribution-grid-snake-dark.svg" alt="Animated Catppuccin Mocha GitHub contribution snake" width="100%" />
-</div>
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aulo007/Aulo007/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aulo007/Aulo007/output/github-contribution-grid-snake-light.svg">
+  <img src="https://raw.githubusercontent.com/Aulo007/Aulo007/output/github-contribution-grid-snake-light.svg" width="100%" alt="Contribution graph for the last year, with a snake moving across the cells.">
+</picture>

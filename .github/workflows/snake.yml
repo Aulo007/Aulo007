@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+name: Generate contribution snake
 
 on:
   schedule:
@@ -16,14 +16,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Generate Catppuccin Mocha contribution snake
+      # Neutral grey cells matched to GitHub's canvas; the snake carries the profile accent.
+      - name: Generate dark and light snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#cba6f7&color_dots=#1e1e2e,#313244,#74c7ec,#94e2d5,#cba6f7
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#f0883e&color_dots=#161b22,#2d333b,#444c56,#768390,#adbac7
+            dist/github-contribution-grid-snake-light.svg?palette=github-light&color_snake=#bc4c00&color_dots=#ebedf0,#d1d9e0,#afb8c1,#818b98,#59636e
 
-      - name: Push snake SVG to output branch
+      - name: Push snake SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
